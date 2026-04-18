@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prescriptive Analytics Quiz</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #f4f7f9; padding: 20px; }
+        .card { max-width: 700px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        h1 { color: #1a73e8; text-align: center; border-bottom: 2px solid #e8f0fe; padding-bottom: 10px; }
+        .q-box { margin-bottom: 25px; padding: 20px; border-radius: 10px; background: #fafafa; border-left: 5px solid #1a73e8; }
+        .q-text { font-weight: bold; margin-bottom: 15px; display: block; color: #2c3e50; }
+        label { display: block; padding: 12px; margin: 8px 0; border: 1px solid #ddd; border-radius: 8px; cursor: pointer; background: white; transition: 0.3s; }
+        label:hover { background: #f0f7ff; border-color: #1a73e8; }
+        input[type="radio"] { margin-right: 12px; transform: scale(1.2); }
+        button { width: 100%; padding: 18px; background: #1a73e8; color: white; border: none; border-radius: 10px; font-size: 1.2em; cursor: pointer; font-weight: bold; }
+        button:hover { background: #1557b0; }
+        #overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); color: white; justify-content: center; align-items: center; text-align: center; flex-direction: column; z-index: 1000; }
+        .score { font-size: 6em; font-weight: bold; color: #4caf50; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Prescriptive Analytics Quiz</h1>
+        <p style="text-align: center; color: #666;">Select the best answer for each question.</p>
+        <form id="quiz">
+<div class="q-box"><span class="q-text">1. What is the primary goal of Prescriptive Analytics?</span><label><input type="radio" name="q1" value="a" required> a) To describe historical events</label><label><input type="radio" name="q1" value="b" required> b) To predict future trends</label><label><input type="radio" name="q1" value="c" required> c) To recommend the best course of action</label><label><input type="radio" name="q1" value="d" required> d) To store data</label></div><div class="q-box"><span class="q-text">2. Which component of an optimization model represents the decisions to be made?</span><label><input type="radio" name="q2" value="a" required> a) Objective Function</label><label><input type="radio" name="q2" value="b" required> b) Constraints</label><label><input type="radio" name="q2" value="c" required> c) Decision Variables</label><label><input type="radio" name="q2" value="d" required> d) Parameters</label></div><div class="q-box"><span class="q-text">3. The 'Objective Function' is used to:</span><label><input type="radio" name="q3" value="a" required> a) List the limitations of the model</label><label><input type="radio" name="q3" value="b" required> b) Define the goal to be maximized or minimized</label><label><input type="radio" name="q3" value="c" required> c) Identify the stakeholders</label><label><input type="radio" name="q3" value="d" required> d) Record the history of the company</label></div><div class="q-box"><span class="q-text">4. What are 'Constraints' in the context of optimization?</span><label><input type="radio" name="q4" value="a" required> a) The final results</label><label><input type="radio" name="q4" value="b" required> b) Predictions of future sales</label><label><input type="radio" name="q4" value="c" required> c) Restrictions or requirements that must be met</label><label><input type="radio" name="q4" value="d" required> d) The software used for calculation</label></div><div class="q-box"><span class="q-text">5. Which type of analytics answers the question: 'What should we do?'</span><label><input type="radio" name="q5" value="a" required> a) Descriptive</label><label><input type="radio" name="q5" value="b" required> b) Diagnostic</label><label><input type="radio" name="q5" value="c" required> c) Predictive</label><label><input type="radio" name="q5" value="d" required> d) Prescriptive</label></div><div class="q-box"><span class="q-text">6. A solution that satisfies all constraints is called a:</span><label><input type="radio" name="q6" value="a" required> a) Optimal Solution</label><label><input type="radio" name="q6" value="b" required> b) Feasible Solution</label><label><input type="radio" name="q6" value="c" required> c) Final Solution</label><label><input type="radio" name="q6" value="d" required> d) Boundary Solution</label></div><div class="q-box"><span class="q-text">7. How does Prescriptive Analytics relate to Predictive Analytics?</span><label><input type="radio" name="q7" value="a" required> a) It is the step before Predictive</label><label><input type="radio" name="q7" value="b" required> b) It uses predictions to suggest actions</label><label><input type="radio" name="q7" value="c" required> c) It ignores predictions entirely</label><label><input type="radio" name="q7" value="d" required> d) They are unrelated</label></div><div class="q-box"><span class="q-text">8. Which of these is a business application of optimization models?</span><label><input type="radio" name="q8" value="a" required> a) Workforce scheduling</label><label><input type="radio" name="q8" value="b" required> b) Supply chain design</label><label><input type="radio" name="q8" value="c" required> c) Revenue management</label><label><input type="radio" name="q8" value="d" required> d) All of the above</label></div><div class="q-box"><span class="q-text">9. In spreadsheet modeling, which tool is commonly used for optimization?</span><label><input type="radio" name="q9" value="a" required> a) Pivot Tables</label><label><input type="radio" name="q9" value="b" required> b) Solver</label><label><input type="radio" name="q9" value="c" required> c) VLOOKUP</label><label><input type="radio" name="q9" value="d" required> d) Conditional Formatting</label></div><div class="q-box"><span class="q-text">10. What is an 'Optimal Solution'?</span><label><input type="radio" name="q10" value="a" required> a) Any feasible solution</label><label><input type="radio" name="q10" value="b" required> b) The best possible feasible solution</label><label><input type="radio" name="q10" value="c" required> c) The first solution found</label><label><input type="radio" name="q10" value="d" required> d) A solution that breaks one constraint</label></div><div class="q-box"><span class="q-text">11. 'Linear Programming' assumes that:</span><label><input type="radio" name="q11" value="a" required> a) All variables are random</label><label><input type="radio" name="q11" value="b" required> b) Relationships between variables are linear</label><label><input type="radio" name="q11" value="c" required> c) There are no constraints</label><label><input type="radio" name="q11" value="d" required> d) The goal is always to minimize</label></div><div class="q-box"><span class="q-text">12. What does 'Simulation' help with in prescriptive analytics?</span><label><input type="radio" name="q12" value="a" required> a) Seeing historical data</label><label><input type="radio" name="q12" value="b" required> b) Testing how a model behaves under uncertainty</label><label><input type="radio" name="q12" value="c" required> c) Deleting incorrect data</label><label><input type="radio" name="q12" value="d" required> d) Writing the final report</label></div><div class="q-box"><span class="q-text">13. A 'Deterministic' model assumes that:</span><label><input type="radio" name="q13" value="a" required> a) Inputs are known with certainty</label><label><input type="radio" name="q13" value="b" required> b) Inputs are completely unknown</label><label><input type="radio" name="q13" value="c" required> c) The model will fail</label><label><input type="radio" name="q13" value="d" required> d) Everything is random</label></div><div class="q-box"><span class="q-text">14. Which phase of analytics deals with 'What is likely to happen?'</span><label><input type="radio" name="q14" value="a" required> a) Descriptive</label><label><input type="radio" name="q14" value="b" required> b) Predictive</label><label><input type="radio" name="q14" value="c" required> c) Prescriptive</label><label><input type="radio" name="q14" value="d" required> d) Optimization</label></div><div class="q-box"><span class="q-text">15. The 'Feasible Region' represents:</span><label><input type="radio" name="q15" value="a" required> a) All possible values for variables</label><label><input type="radio" name="q15" value="b" required> b) The set of all solutions that satisfy the constraints</label><label><input type="radio" name="q15" value="c" required> c) Only the best solution</label><label><input type="radio" name="q15" value="d" required> d) The area where the model is incorrect</label></div>
+            <button type="submit">Submit Quiz & See My Score</button>
+        </form>
+    </div>
+    <div id="overlay">
+        <h2>Quiz Complete!</h2>
+        <p>Your Final Score:</p>
+        <div class="score" id="finalScore">0 / 15</div>
+        <button style="width: 250px; margin-top: 20px;" onclick="location.reload()">Take Quiz Again</button>
+    </div>
+    <script>
+        const key = {q1:'c',q2:'c',q3:'b',q4:'c',q5:'d',q6:'b',q7:'b',q8:'d',q9:'b',q10:'b',q11:'b',q12:'b',q13:'a',q14:'b',q15:'b'};
+        document.getElementById('quiz').onsubmit = function(e) {
+            e.preventDefault();
+            let score = 0;
+            const data = new FormData(this);
+            for(let k in key) { if(data.get(k) === key[k]) score++; }
+            document.getElementById('finalScore').innerText = score + " / 15";
+            document.getElementById('overlay').style.display = 'flex';
+            window.scrollTo(0, 0);
+        };
+    </script>
+</body>
+</html>
